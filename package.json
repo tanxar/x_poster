@@ -1,0 +1,14 @@
+{
+  "name": "next-pump-radar-tools",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "x:setup": "node x_poster.mjs --setup",
+    "x:post": "node x_poster.mjs"
+  },
+  "dependencies": {
+    "cloakbrowser": "latest",
+    "dotenv": "latest",
+    "playwright-core": "latest"
+  }
+}

@@ -1,0 +1,15 @@
+cd "/Users/stathisxaralampidhs/Desktop/python test"
+
+# 1) Python env
+source .venv/bin/activate
+pip install -r requirements.txt
+playwright install chromium
+
+# 2) Node deps (για x_poster.mjs)
+npm install
+
+
+
+Μία φορά setup για X login: npm run x:setup
+
+python telegram_group_listener.py

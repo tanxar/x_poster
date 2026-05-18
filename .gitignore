@@ -1,0 +1,30 @@
+# Secrets & sessions
+.env
+.env.*
+!.env.example
+*.session
+*.session-journal
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.Python
+
+# Node
+node_modules/
+
+# Browser profiles (X login state)
+cloak-profile/
+chrome-profile/
+chrome-profile-test/
+
+# Logs & runtime output
+*.log
+telegram_messages.log
+telegram_messages_modified.log
+
+# OS / IDE
+.DS_Store
+.idea/
+.vscode/
